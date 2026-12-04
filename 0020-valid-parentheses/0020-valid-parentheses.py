@@ -4,7 +4,9 @@ class Solution:
         pair={")":"(","}":"{","]":"["}
         for ch in s:
             if ch in pair:
-                if not stack or stack.pop()!=pair[ch]:
+                if stack and stack[-1]==pair[ch]:
+                    stack.pop()
+                else:
                     return False
             else:
                 stack.append(ch)
