@@ -13,6 +13,7 @@
 | [0031-next-permutation](https://github.com/mishaamin229/leetcode/tree/main/0031-next-permutation/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0994-rotting-oranges](https://github.com/mishaamin229/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Hash Table
@@ -23,6 +24,7 @@
 | [0013-roman-to-integer](https://github.com/mishaamin229/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0141-linked-list-cycle](https://github.com/mishaamin229/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0242-valid-anagram](https://github.com/mishaamin229/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mishaamin229/leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
@@ -37,6 +39,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mishaamin229/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/mishaamin229/leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -108,6 +111,7 @@
 | [0018-4sum](https://github.com/mishaamin229/leetcode/tree/main/0018-4sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0242-valid-anagram](https://github.com/mishaamin229/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mishaamin229/leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -153,6 +157,7 @@
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -162,6 +167,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
