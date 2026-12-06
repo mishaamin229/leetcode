@@ -10,6 +10,7 @@
 | [0018-4sum](https://github.com/mishaamin229/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/mishaamin229/leetcode/tree/main/0031-next-permutation/) | Medium |
+| [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0994-rotting-oranges](https://github.com/mishaamin229/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Hash Table
@@ -142,4 +143,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
