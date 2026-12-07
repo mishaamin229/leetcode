@@ -11,6 +11,7 @@
 | [0018-4sum](https://github.com/mishaamin229/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/mishaamin229/leetcode/tree/main/0031-next-permutation/) | Medium |
+| [0039-combination-sum](https://github.com/mishaamin229/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -180,4 +181,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/mishaamin229/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0039-combination-sum](https://github.com/mishaamin229/leetcode/tree/main/0039-combination-sum/) | Medium |
 <!---LeetCode Topics End-->
