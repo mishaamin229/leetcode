@@ -14,6 +14,7 @@
 | [0039-combination-sum](https://github.com/mishaamin229/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/mishaamin229/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/mishaamin229/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/mishaamin229/leetcode/tree/main/0046-permutations/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -195,4 +196,5 @@
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/mishaamin229/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/mishaamin229/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/mishaamin229/leetcode/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
