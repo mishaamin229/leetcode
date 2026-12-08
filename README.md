@@ -15,6 +15,7 @@
 | [0040-combination-sum-ii](https://github.com/mishaamin229/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/mishaamin229/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/mishaamin229/leetcode/tree/main/0046-permutations/) | Medium |
+| [0048-rotate-image](https://github.com/mishaamin229/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -44,6 +45,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mishaamin229/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/mishaamin229/leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0048-rotate-image](https://github.com/mishaamin229/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Recursion
@@ -166,6 +168,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/mishaamin229/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0994-rotting-oranges](https://github.com/mishaamin229/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
