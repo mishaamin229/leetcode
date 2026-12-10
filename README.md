@@ -17,6 +17,7 @@
 | [0046-permutations](https://github.com/mishaamin229/leetcode/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/mishaamin229/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0056-merge-intervals](https://github.com/mishaamin229/leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/mishaamin229/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -86,6 +87,7 @@
 | [0031-next-permutation](https://github.com/mishaamin229/leetcode/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/mishaamin229/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/mishaamin229/leetcode/tree/main/0061-rotate-list/) | Medium |
+| [0075-sort-colors](https://github.com/mishaamin229/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/mishaamin229/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -134,6 +136,7 @@
 | [0015-3sum](https://github.com/mishaamin229/leetcode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/mishaamin229/leetcode/tree/main/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/mishaamin229/leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/mishaamin229/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mishaamin229/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0242-valid-anagram](https://github.com/mishaamin229/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -218,4 +221,9 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/mishaamin229/leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/mishaamin229/leetcode/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/mishaamin229/leetcode/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
