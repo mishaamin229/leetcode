@@ -56,6 +56,7 @@
 | [0002-add-two-numbers](https://github.com/mishaamin229/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/mishaamin229/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/mishaamin229/leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0062-unique-paths](https://github.com/mishaamin229/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Recursion
@@ -105,6 +106,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mishaamin229/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0042-trapping-rain-water](https://github.com/mishaamin229/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0062-unique-paths](https://github.com/mishaamin229/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0118-pascals-triangle](https://github.com/mishaamin229/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
@@ -258,4 +260,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/mishaamin229/leetcode/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
