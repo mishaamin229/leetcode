@@ -79,6 +79,7 @@
 | [0020-valid-parentheses](https://github.com/mishaamin229/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mishaamin229/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0038-count-and-say](https://github.com/mishaamin229/leetcode/tree/main/0038-count-and-say/) | Medium |
+| [0072-edit-distance](https://github.com/mishaamin229/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0242-valid-anagram](https://github.com/mishaamin229/leetcode/tree/main/0242-valid-anagram/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -111,6 +112,7 @@
 | [0042-trapping-rain-water](https://github.com/mishaamin229/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0062-unique-paths](https://github.com/mishaamin229/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/mishaamin229/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0072-edit-distance](https://github.com/mishaamin229/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0118-pascals-triangle](https://github.com/mishaamin229/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
