@@ -129,6 +129,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0098-validate-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/mishaamin229/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/mishaamin229/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mishaamin229/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -143,6 +144,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0098-validate-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/mishaamin229/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/mishaamin229/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mishaamin229/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -176,6 +178,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0098-validate-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/mishaamin229/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/mishaamin229/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mishaamin229/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -229,6 +232,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/mishaamin229/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0098-validate-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mishaamin229/leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mishaamin229/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
