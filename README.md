@@ -33,6 +33,7 @@
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/mishaamin229/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/mishaamin229/leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/mishaamin229/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/mishaamin229/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0645-set-mismatch](https://github.com/mishaamin229/leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0969-pancake-sorting](https://github.com/mishaamin229/leetcode/tree/main/0969-pancake-sorting/) | Medium |
