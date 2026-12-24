@@ -29,6 +29,7 @@
 | [0118-pascals-triangle](https://github.com/mishaamin229/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/mishaamin229/leetcode/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mishaamin229/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/mishaamin229/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/mishaamin229/leetcode/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/mishaamin229/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/mishaamin229/leetcode/tree/main/0189-rotate-array/) | Medium |
@@ -49,6 +50,7 @@
 | [0073-set-matrix-zeroes](https://github.com/mishaamin229/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/mishaamin229/leetcode/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/mishaamin229/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0141-linked-list-cycle](https://github.com/mishaamin229/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/mishaamin229/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/mishaamin229/leetcode/tree/main/0169-majority-element/) | Easy |
@@ -355,4 +357,8 @@
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/mishaamin229/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mishaamin229/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/mishaamin229/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
