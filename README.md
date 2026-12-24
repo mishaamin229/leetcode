@@ -103,6 +103,7 @@
 | [0038-count-and-say](https://github.com/mishaamin229/leetcode/tree/main/0038-count-and-say/) | Medium |
 | [0072-edit-distance](https://github.com/mishaamin229/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0125-valid-palindrome](https://github.com/mishaamin229/leetcode/tree/main/0125-valid-palindrome/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/mishaamin229/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0242-valid-anagram](https://github.com/mishaamin229/leetcode/tree/main/0242-valid-anagram/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -142,6 +143,7 @@
 | [0118-pascals-triangle](https://github.com/mishaamin229/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/mishaamin229/leetcode/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mishaamin229/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/mishaamin229/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -319,6 +321,7 @@
 | [0040-combination-sum-ii](https://github.com/mishaamin229/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/mishaamin229/leetcode/tree/main/0046-permutations/) | Medium |
 | [0090-subsets-ii](https://github.com/mishaamin229/leetcode/tree/main/0090-subsets-ii/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/mishaamin229/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
