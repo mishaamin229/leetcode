@@ -73,6 +73,7 @@
 | [0141-linked-list-cycle](https://github.com/mishaamin229/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/mishaamin229/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/mishaamin229/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/mishaamin229/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +133,7 @@
 | [0234-palindrome-linked-list](https://github.com/mishaamin229/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/mishaamin229/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mishaamin229/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/mishaamin229/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0969-pancake-sorting](https://github.com/mishaamin229/leetcode/tree/main/0969-pancake-sorting/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
